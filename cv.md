@@ -17,6 +17,10 @@ permalink: /cv/
             
 ### Honors and Grants 
 
+* **2021-3**     Collaborative Research in Computational Neuroscience (CRCNS);  
+  National Eye Institute (US)/National Institute of Information and
+  Communications Technology (NICT) (role: Co-PI with Jonathan Winawer and
+  Hiromasa Takemura)
 * **2013**       Trainee Abstract Travel Award Winner, [OHBM](https://www.humanbrainmapping.org/)
 * **2006**       Student Paper Competition Finalist, American Medical Informatics Association
 * **2005-2008**  National Library of Medicine Research Training Grant
@@ -44,12 +48,40 @@ permalink: /cv/
 
 ### Publications
 
-* Gaglianese A, Branco MP, Groen I, **Benson NC**, Vansteensel MJ, Murray MM, Petridou N, Ramsey NF. (**2020**)
-  Electrocorticography Evidence of Tactile Responses in Visual Cortices. Brain Topogr.
+* Kupers ER, **Benson NC**, Carrasco M, Winawer J (**2022**) Asymmetries around the visual field:
+  From retina to cortex to behavior. *PLOS Comput. Biol.* **18**:e1009771. DOI:
+  [10.1371/journal.pcbi.1009771](https://doi.org/10.1371/journal.pcbi.1009771)
+* Gibaldi A, **Benson NC**, Banks MS (**2021**) Crossed-uncrossed projections from primate retina
+  are adapted to disparities of natural scenes. *Proc. Nat. Acad. Sci. U. S. A.* **118**. DOI:
+  [10.1073/pnas.2015651118](https://doi.org/10.1073/pnas.2015651118).
+* Kupers ER, **Benson NC**, Winawer J (**2021**) A visual encoding model links
+  magnetoencephalography signals to neural synchrony in human cortex. *NeuroImage*
+  **245**:118655. DOI:
+  [10.1016/j.neuroimage.2021.118655](https://doi.org/10.1016/j.neuroimage.2021.118655)
+* Himmelberg MM, Kurzawski JW, **Benson NC**, Pelli DG, Carrasco M, Winawer J (**2021**)
+  Cross-dataset reproducibility of human retinotopic maps. *NeuroImage* **244**:118609. DOI:
+  [10.1016/j.neuroimage.2021.118609](https://doi.org/10.1016/j.neuroimage.2021.118609)
+* Kupers ER, Edadan A, **Benson NC**, Zuiderbaan W, de Jong MC, Dumoulin SO, Winawer J (**2021**) A
+  population receptive field model of the magnetoencephalography response. *NeuroImage*
+  **244**:118554. DOI:
+  [10.1016/j.neuroimage.2021.118554](https://doi.org/10.1016/j.neuroimage.2021.118554)
+* **Benson NC**, Kupers ER, Babot A, Carrasco M, Winawer J (**2021**) Cortical Magnification in
+  Human Visual Cortex Parallels Task Performance around the Visual Field. *Elife* **10**. DOI:
+  [10.7554/eLife.67685](https://doi.org/10.7554/eLife.67685).
+* Winawer J, **Benson NC** (**2020**) Population Receptive Field Models in Human Visual Cortex. *The
+  Cognitive Neurosciences*, 6th ed., edited by David Poeppel, George R. Mangun, Michael
+  S. Gazzaniga. 
+* Gaglianese A, Branco MP, Groen I, **Benson NC**, Vansteensel MJ, Murray MM, Petridou N, Ramsey NF (**2020**)
+  Electrocorticography Evidence of Tactile Responses in Visual Cortices. **Brain Topogr.**
   DOI: [10.1007/s10548-020-00783-4](https://doi.org/10.1007/s10548-020-00783-4)
 * Lerma-Usabiaga G, **Benson NC**, Winawer J, Wandell BA (**2020**) A validation framework for
   neuroimaging software: The case of population receptive fields. *PLOS Comput. Biol.* **16**(6):e1007924.
   DOI: [10.1371/journal.pcbi.1007924](https://doi.org/10.1371/journal.pcbi.1007924)
+* Rutland J, Delman B, Huang KH, Verma G, **Benson N**, Villavisanis D, Lin HM, Bederson J, Chelnis
+  J, Balchandani P, Shrivastava R (**2020**) Primary Visual Cortical Thickness Correlates with
+  Visual Field Defects in Patients with Pituitary Macroadenomas: A Structural 7-Tesla Retinotopic
+  Analysis: A001. *J. Neurol. Surg. B: Skull Base*. **81**(S01):S1-S272. DOI:
+  [10.1055/s-0040-1702293](https://doi.org/10.1055/s-0040-1702293)
 * Zhou J, **Benson NC**, Kay K, Winawer J (**2019**) Predicting neuronal dynamics with a delayed gain
   control model. _PLOS Comput. Biol._ **15**(11): e1007484.
   DOI: [10.1371/journal.pcbi.1007484](https://doi.org/10.1371/journal.pcbi.1007484)
@@ -106,6 +138,9 @@ permalink: /cv/
 
 ### Conference Abstracts
 
+* Kruper J, **Benson NC**, Caffarra S, Owen J, Wu Y, Lee A. (**2022**) Tissue properties of optic
+  radiations representing the foveal and peripheral visual fields. *Optical Society of America, Fall
+  Vision Meeting* **22**:15. DOI: [10.1167/jov.22.3.15](https://doi.org/10.1167/jov.22.3.15)
 * **Benson NC**, Yoon J, Forenzo D, Engel SA, Winawer J, Kay KN (**2019**) Surface area and cortical
   magnification of V1, V2, and V3 in a large sample of human observers. _Vision Sciences Society_
   (Poster)
