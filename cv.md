@@ -16,21 +16,42 @@ permalink: /cv/
 * B. S., Purdue University, 2001&ndash;2005  
   Major Concentrations: Mathematics, Computer Science, Biology (triple-major)
 
+
+### Experience 
+
+* **2020-Present** Senior Data Scientist and Data Science Fellow,  
+  eScience Institute, University of Washington
+* **2016-2020**  Research Scientist with with Dr. Jonathan Winawer,  
+  Dept. of Psychology, New York University
+* **2014-2016**  Post-doctoral Fellowship with Dr. Jonathan Winawer,  
+  Dept. of Psychology, New York University
+* **2010-2014**  Post-doctoral Fellowship with Drs. David Brainard and Geoff Aguirre,  
+  Depts. of Psychology and Neurology, University of Pennsylvania
+* **2006-2010**  Graduate Student under Dr. Valerie Daggett,  
+  Protein Simulation Analysis and Data Mining, Division of Biomedical and Health Informatics, University of Washington
+* **2006**       Graduate Rotation with Dr. Ira Kalet,  
+  Markov Models as a Method of Predicting Tumor Spread
+* **2005**       Graduate Rotation with Dr. Valerie Daggett,  
+  Clustering of Protein Transition States
+* **2003-2005**  Undergraduate Research Assistant under Dr. Chris Bailey-Kellogg,  
+  Graph Theory and NMR
+
+
 ### Awards and Grants
 
-* **2025&ndash;2029**
-  Contributions of Self-Focused Attention to Early Warning Indicators of
-  Cognitive Behavioral Therapy Non-Response  
-  National Institute of Mental Health, R01 MH133581  
-  Co-I (PI: Dr. Angela Fang)  
-  Total award amount: $3,590,295
 * **2025&ndash;2028**
   CRCNS: A computational approach to map visual cortex organization in the
   human brain  
   National Eye Institute, R01 EY033628  
   Lead-PI (Co-PI: Dr. Jonathan Winawer)  
   Total award amount: $2,252,837
-* **2021&ndash;2026**
+* **2025&ndash;2029**
+  Contributions of Self-Focused Attention to Early Warning Indicators of
+  Cognitive Behavioral Therapy Non-Response  
+  National Institute of Mental Health, R01 MH133581  
+  Co-I (PI: Dr. Angela Fang)  
+  Total award amount: $3,590,295
+* **2022&ndash;2027**
   Summer institute in Neuroimaging and Data Science  
   National Institute of Mental Health, R25 MH112480  
   Lead-PI (Co-PI: Dr. Ariel Rokem)  
@@ -54,25 +75,6 @@ permalink: /cv/
   ARCS Foundation Top Future Scientist Fellowship, [www.arcsfoundation.org](https://cfn.upenn.edu/aguirre/wiki/)
 * **2004**
   Hughes Bioinformatics Undergraduate Research Fellowship
-
-### Experience 
-
-* **2020-Present** Senior Data Scientist and Data Science Fellow,  
-  eScience Institute, University of Washington
-* **2016-2020**  Research Scientist with with Dr. Jonathan Winawer,  
-  Dept. of Psychology, New York University
-* **2014-2016**  Post-doctoral Fellowship with Dr. Jonathan Winawer,  
-  Dept. of Psychology, New York University
-* **2010-2014**  Post-doctoral Fellowship with Drs. David Brainard and Geoff Aguirre,  
-  Depts. of Psychology and Neurology, University of Pennsylvania
-* **2006-2010**  Graduate Student under Dr. Valerie Daggett,  
-  Protein Simulation Analysis and Data Mining, Division of Biomedical and Health Informatics, University of Washington
-* **2006**       Graduate Rotation with Dr. Ira Kalet,  
-  Markov Models as a Method of Predicting Tumor Spread
-* **2005**       Graduate Rotation with Dr. Valerie Daggett,  
-  Clustering of Protein Transition States
-* **2003-2005**  Undergraduate Research Assistant under Dr. Chris Bailey-Kellogg,  
-  Graph Theory and NMR
 
 
 ### Publications
@@ -231,6 +233,7 @@ permalink: /cv/
   predicting regional tumor spread in the lymphatic system of the head and
   neck. _AMIA Annu. Symp. Proc._ :31-5
 
+
 ### Conference Abstracts
 
 * Lam N, Fahrenthold B, Cavanaugh M, Redmond B, Yang J, Tadin D, Carrasco M,
@@ -262,60 +265,78 @@ permalink: /cv/
   the foveal and peripheral visual fields. *Optical Society of America, Fall
   Vision Meeting* **22**:15. DOI:
   [10.1167/jov.22.3.15](https://doi.org/10.1167/jov.22.3.15)
-* **Benson NC**, Yoon J, Forenzo D, Engel SA, Winawer J, Kay KN (**2019**) Surface area and cortical
-  magnification of V1, V2, and V3 in a large sample of human observers. _Vision Sciences Society_
-  (Poster)
-* Yoon J, **Benson NC**, Forenzo D, Engel SA, Winawer J, Kay KN (**2019**) Heritability of V1/V2/V3
-  surface area in the 7t HCP Retinotopy Dataset. _Vision Sciences Society_ (Poster)
-* Burchell A, **Benson NC**, Zhou J, Winawer JA, Pelli DG (**2019**) Using fMRI to link crowding to
-  hV4. _Vision Sciences Society_ (Talk)
-* Kupers ER, **Benson NC**, Winawer J (**2019**) A model-based approach to link MEG responses to
-  neuronal synchrony in visual cortex. _Vision Sciences Society_ (Talk)
-* Yucel EI, **Benson NC**, Tong Y, Frederick B, Fine I, Rokem A (**2019**) The alignment of systemic
-  low frequency oscillations with V1 retinotopic organization. _Vision Sciences Society_ (Poster)
-* **Benson NC**, Jamison KW, Arcaro MJ, Vu AT, Glasser MF, Coalson TS, Van Essen DV, Yacoub E,
-  Ugurbil K, Winawer J, Kay K (**2018**) The HCP 7T Retinotopy Dataset. _Society for Neuroscience_
-  (Talk)
-* **Benson NC**, Jamison KW, Vu AT, Winawer J, Kay KN (**2018**) The HCP 7T Retinotopy Dataset: A
-  new resource for investigating the organization of human visual cortex. _J. Vis._ **8**(10):215.
+* **Benson NC**, Yoon J, Forenzo D, Engel SA, Winawer J, Kay KN (**2019**)
+  Surface area and cortical magnification of V1, V2, and V3 in a large sample
+  of human observers. _Vision Sciences Society_ (Poster)
+* Yoon J, **Benson NC**, Forenzo D, Engel SA, Winawer J, Kay KN (**2019**)
+  Heritability of V1/V2/V3 surface area in the 7t HCP Retinotopy
+  Dataset. _Vision Sciences Society_ (Poster)
+* Burchell A, **Benson NC**, Zhou J, Winawer JA, Pelli DG (**2019**) Using fMRI
+  to link crowding to hV4. _Vision Sciences Society_ (Talk)
+* Kupers ER, **Benson NC**, Winawer J (**2019**) A model-based approach to link
+  MEG responses to neuronal synchrony in visual cortex. _Vision Sciences
+  Society_ (Talk)
+* Yucel EI, **Benson NC**, Tong Y, Frederick B, Fine I, Rokem A (**2019**) The
+  alignment of systemic low frequency oscillations with V1 retinotopic
+  organization. _Vision Sciences Society_ (Poster)
+* **Benson NC**, Jamison KW, Arcaro MJ, Vu AT, Glasser MF, Coalson TS, Van
+  Essen DV, Yacoub E, Ugurbil K, Winawer J, Kay K (**2018**) The HCP 7T
+  Retinotopy Dataset. _Society for Neuroscience_ (Talk)
+* **Benson NC**, Jamison KW, Vu AT, Winawer J, Kay KN (**2018**) The HCP 7T
+  Retinotopy Dataset: A new resource for investigating the organization of
+  human visual cortex. _J. Vis._ **8**(10):215.
   DOI:[10.1167/18.10.215](https://doi.org/10.1167/18.10.215) (Poster)
-* Broderick W, **Benson C**, Simoncelli E, Winawer J. (**2018)** Mapping Spatial Frequency
-  Preferences in the Human Visual Cortex. *J. Vis.* **18**(10):253-253.
-* **Benson NC**, Broderick WF, M&uuml;ller H, Winawer J (**2017**) From Retina to Extra-striate
-  cortex: Forward Models of Visual Input; Toward a Standard Cortical Observer. _Optical Society of
-  America, Fall Vision Meeting_ (Invited Talk)
-* **Benson NC**, Broderick WF, M&uuml;ller H, Winawer J (**2017**) An anatomically-defined template
-  of BOLD response in V1-V3. _J. Vis._
-  **17**(10):585. DOI:[10.1167/17.10.585](https://doi.org/10.1167/17.10.585) (Talk)
-* Zhou J, **Benson NC**, Kay K, Winawer J (**2016**) Temporal Summation and Adaptation in Human
-  Visual Cortex. _J. Vis._ **16**(12):1228-1228 (Poster)
-* Bock A, **Benson NC**, Mattar M, Aguirre G (**2016**) Template fitting to automatically derive
-  V1-V3 retinotopy from inter-areal functional correlations. _J. Vis._ **16**(12):136-136 (Poster)
-* **Benson NC**, Aguirre GK, Winawer J (**2015**) Use of a prior to improving the retinotopic maps of
-  individual subjects. _J. Vis._ **15**(12):584-584 (Poster)
-* **Benson NC**, Butt OH, Aguirre GK (**2014**) Spontaneous visual cortex activity predicts eccentricity
-  and is related to receptive field size. _J. Vis._ **14**(10):587-587 (Talk)
-* **Benson NC**, Butt OH, Brainard DH, Aguirre GK (**2014**) Gordon Holmes 100 Years Later: Cortical
-  Folding Predicts Retinotopic Organization. _Neurol._ **82**(10 Supplement):P6.285 (Poster)
-* Datta R, **Benson N**, Daina A, Gennatas E, Prasad S, Butt O, Aguirre G (**2014**) A Single Mode
-  Of Brain Alteration In Blindness. A Multimodal MR Imaging Study. _Neurol._ **82**(10
-  Supplement):S40.006 (Poster)
-* Butt OH, **Benson NC**, Datta R, Aguirre GK (**2013**) Blindness subtly alters the distant
-  functional connectivity of dorsal and ventral extra-striate cortex. _J. Vis._ **13**(9):280-280.
+* Broderick W, **Benson C**, Simoncelli E, Winawer J. (**2018)** Mapping
+  Spatial Frequency Preferences in the Human Visual Cortex. *J. Vis.*
+  **18**(10):253-253.
+* **Benson NC**, Broderick WF, M&uuml;ller H, Winawer J (**2017**) From Retina
+  to Extra-striate cortex: Forward Models of Visual Input; Toward a Standard
+  Cortical Observer. _Optical Society of America, Fall Vision Meeting_ (Invited
+  Talk)
+* **Benson NC**, Broderick WF, M&uuml;ller H, Winawer J (**2017**) An
+  anatomically-defined template of BOLD response in V1-V3. _J. Vis._
+  **17**(10):585. DOI:[10.1167/17.10.585](https://doi.org/10.1167/17.10.585)
+  (Talk)
+* Zhou J, **Benson NC**, Kay K, Winawer J (**2016**) Temporal Summation and
+  Adaptation in Human Visual Cortex. _J. Vis._ **16**(12):1228-1228 (Poster)
+* Bock A, **Benson NC**, Mattar M, Aguirre G (**2016**) Template fitting to
+  automatically derive V1-V3 retinotopy from inter-areal functional
+  correlations. _J. Vis._ **16**(12):136-136 (Poster)
+* **Benson NC**, Aguirre GK, Winawer J (**2015**) Use of a prior to improving
+  the retinotopic maps of individual subjects. _J. Vis._ **15**(12):584-584
+  (Poster)
+* **Benson NC**, Butt OH, Aguirre GK (**2014**) Spontaneous visual cortex
+  activity predicts eccentricity and is related to receptive field
+  size. _J. Vis._ **14**(10):587-587 (Talk)
+* **Benson NC**, Butt OH, Brainard DH, Aguirre GK (**2014**) Gordon Holmes 100
+  Years Later: Cortical Folding Predicts Retinotopic Organization. _Neurol._
+  **82**(10 Supplement):P6.285 (Poster)
+* Datta R, **Benson N**, Daina A, Gennatas E, Prasad S, Butt O, Aguirre G
+  (**2014**) A Single Mode Of Brain Alteration In Blindness. A Multimodal MR
+  Imaging Study. _Neurol._ **82**(10 Supplement):S40.006 (Poster)
+* Butt OH, **Benson NC**, Datta R, Aguirre GK (**2013**) Blindness subtly
+  alters the distant functional connectivity of dorsal and ventral
+  extra-striate cortex. _J. Vis._ **13**(9):280-280.
   DOI:[10.1167/13.9.280](https://doi.org/10.1167/13.9.280) (Poster)
-* **Benson NC**, Butt OH, Jain S, Brainard DH, Aguirre GK (**2013**) Cortical surface structure
-  predicts extrastriate retinotopic function. _J. Vis._ **13**(9):271-271.
-  DOI:[10.1167/13.9.271](https://doi.org/10.1167/13.9.271) (Poster)
-* **Benson N**, Brainard D (**2012**) An Unsupervised Learning Technique for Typing Cones in the
-  Retinal Mosaic. _J. Vis._
-  **12**(9):110-110. DOI:[10.1167/12.9.110](https://doi.org/10.1167/12.9.110) (Talk)
-* Butt OH, **Benson N**, Datta R, Aguirre GK (**2012**) V1 resting-state functional connectivity
-  reflects polar angle and eccentricity both within and between hemispheres. _J. Vis._
-  **12**(9):574-574. DOI:[10.1167/12.9.574](https://doi.org/10.1167/12.9.574) (Poster)
-* **Benson NC**, Brainard DH, Stambolian D (**2012**) Contrast sensitivity at soft drusen in early
-  age-related macular degeneration using fine-detail perimetry. _Association for Research in Vision
-  and Ophthalmology (ARVO) Meeting._ (Poster)
-* **Benson NC**, Butt OH, Datta R, Brainard DH, Aguirre GK (**2011**) A universal retinotopic
-  mapping of V1 with respect to anatomy. _J. Vis._ **11**(11):1067 (Poster)
-* Butt OH, **Benson NC**, Datta R, Brainard DH, Aguirre GK (2011) Multi-focal and phase-encoded
-  retinotopy compared. _J. Vis._ **11**(11):1069 (Poster)
+* **Benson NC**, Butt OH, Jain S, Brainard DH, Aguirre GK (**2013**) Cortical
+  surface structure predicts extrastriate retinotopic function. _J. Vis._
+  **13**(9):271-271.  DOI:[10.1167/13.9.271](https://doi.org/10.1167/13.9.271)
+  (Poster)
+* **Benson N**, Brainard D (**2012**) An Unsupervised Learning Technique for
+  Typing Cones in the Retinal Mosaic. _J. Vis._
+  **12**(9):110-110. DOI:[10.1167/12.9.110](https://doi.org/10.1167/12.9.110)
+  (Talk)
+* Butt OH, **Benson N**, Datta R, Aguirre GK (**2012**) V1 resting-state
+  functional connectivity reflects polar angle and eccentricity both within and
+  between hemispheres. _J. Vis._
+  **12**(9):574-574. DOI:[10.1167/12.9.574](https://doi.org/10.1167/12.9.574)
+  (Poster)
+* **Benson NC**, Brainard DH, Stambolian D (**2012**) Contrast sensitivity at
+  soft drusen in early age-related macular degeneration using fine-detail
+  perimetry. _Association for Research in Vision and Ophthalmology (ARVO)
+  Meeting._ (Poster)
+* **Benson NC**, Butt OH, Datta R, Brainard DH, Aguirre GK (**2011**) A
+  universal retinotopic mapping of V1 with respect to anatomy. _J. Vis._
+  **11**(11):1067 (Poster)
+* Butt OH, **Benson NC**, Datta R, Brainard DH, Aguirre GK (2011) Multi-focal
+  and phase-encoded retinotopy compared. _J. Vis._ **11**(11):1069 (Poster)
