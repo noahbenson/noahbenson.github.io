@@ -13,7 +13,7 @@ permalink: /software/
   numerous utilities for reading, interpolating, and registering cortical data,
   especially retinotopic mapping data.  
   [Documentation]({{site.baseurl}}/docs/neuropythy/html/index.html)
-* **[cortex-annotate](https://github.com/noahbenson/cortex-annotate) is a
+* **[cortex-annotate](https://github.com/noahbenson/cortex-annotate)** is a
   configurable Python library and tool that supports annotation of cortical
   surfaces using Jupyter notebooks.
 * **[immlib](https://github.com/noahbenson/immlib)** is a Python library that
