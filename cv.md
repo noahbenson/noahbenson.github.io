@@ -79,10 +79,6 @@ permalink: /cv/
 
 ### Publications
 
-* **Benson NC**, Song B, Chen S, Miyata T, Takemura H, Winawer J (**2025**) Machine
-  Learning Matches Human Performance at Segmenting the Human Visual
-  Cortex. *bioRxiv* 2025.01.012345. DOI:
-  [10.1101/2025.01.012345](https://doi.org/10.1101/2025.05.16.654503)
 * Ribeiro FL, Satzger R, Hoffstaedter F, Bürgner C, Herholz P, Linhardt D,
   **Benson NC**, Schwarzkopf DS, Puckett AM, Bollmann S, Herbert MN (**2026**)
   Predicting functional topography of the human visual cortex from cortical
@@ -91,6 +87,10 @@ permalink: /cv/
 * Ribeiro FL, **Benson NC**, Puckett AM (**2025**) Human retinotopic mapping: From
   empirical to computational models of retinotopy. *Journal of Vision*
   **25**(8):14. DOI: [10.1167/jov.25.8.14](https://doi.org/10.1167/jov.25.8.14)
+* **Benson NC**, Song B, Chen S, Miyata T, Takemura H, Winawer J (**2025**) Machine
+  Learning Matches Human Performance at Segmenting the Human Visual
+  Cortex. *bioRxiv* 2025.01.012345. DOI:
+  [10.1101/2025.01.012345](https://doi.org/10.1101/2025.05.16.654503)
 * Kurzawski JW, Qiu BS, Majaj NJ, **Benson NC**, Pelli DG, Winawer J (**2025**)
   Human V4 size predicts crowding distance. *Nature communications*
   **16**(1):3876. DOI:
