@@ -131,6 +131,21 @@ div.toTop {
   font-size: 10pt;
 }
 
+.archive-notice {
+  margin: 20px 0;
+  padding: 12px 15px;
+  border-left: 4px solid $gray;
+  background: $lightGray;
+  color: $darkGray;
+  font-size: 16px;
+}
+
+.archive-link {
+  margin-top: 30px;
+  font-size: 14px;
+  color: $gray;
+}
+
 // Specify the color of the selection
 ::-moz-selection {
   color: $black;

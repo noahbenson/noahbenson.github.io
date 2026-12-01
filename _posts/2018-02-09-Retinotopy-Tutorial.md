@@ -2,6 +2,7 @@
 layout: post
 title: Retinotopic Mapping Tutorial
 mathjax: true
+archived: true
 ---
 
 <a name="top"></a>A tutorial on processing MRI data from a retinotopic mapping experiment.
