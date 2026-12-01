@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Cortical Magnification
+mathjax: true
 ---
 
 An analysis of cortical magnification data across 8 subjects.

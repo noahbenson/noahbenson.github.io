@@ -19,8 +19,8 @@ permalink: /software/
 * **[immlib](https://github.com/noahbenson/immlib)** is a Python library that
   supports scientific workflows built around immutable data.  
   [Documentation](https://noahbenson.github.io/immlib/intro.html)
-* **[pimms](https://github.com/noahbenson/pimms)** is a Python library that the
-   same operations as immlib; pimms was essenitally a prototype library for
+* **[pimms](https://github.com/noahbenson/pimms)** is a Python library that provides the
+   same operations as immlib; pimms was essentially a prototype library for
    immlib.  
    [Documentation]({{site.baseurl}}/docs/pimms/html/index.html)
 * **[Neurotica](https://github.com/noahbenson/Neurotica)** is a Mathematica
