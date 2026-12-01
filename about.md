@@ -21,7 +21,7 @@ Vitae]({{site.baseurl}}/cv/).
   Prof. [Jonathan Winawer](https://wp.nyu.edu/winawerlab/) &nbsp;**&#124;**&nbsp; Research Scientist  
   [New York University](https://nyu.edu) &nbsp;**&#124;**&nbsp; [Psychology](https://as.nyu.edu/psychology.html)  
 * **2010-2014**  
-  Profs. [David Brainard](https://color.psych.upenn.edu/) and [Geoff Aguirre](http://www.gkaguirre.com/) &nbsp;**&#124;**&nbsp; Post-doctoral Associate  
+  Profs. [David Brainard](https://color.psych.upenn.edu/) and [Geoff Aguirre](https://www.gkaguirre.com/) &nbsp;**&#124;**&nbsp; Post-doctoral Associate  
   [University of Pennsylvania](https://upenn.edu/) &nbsp;**&#124;**&nbsp; [Psychology](https://psych.upenn.edu/) and [Neurology](https://www.med.upenn.edu/neurology/)  
 
 ## Contact me

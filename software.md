@@ -8,7 +8,7 @@ permalink: /software/
 
 * **[Neuropythy](https://github.com/noahbenson/neuropythy)** is a Python
   library that is intended to build on the existing
-  [nibabel](http://nipy.org/nibabel/) library. Neuropythy provides easy access
+  [nibabel](https://nipy.org/nibabel/) library. Neuropythy provides easy access
   to anatomical data stored in FreeSurfer subject directories, and provides
   numerous utilities for reading, interpolating, and registering cortical data,
   especially retinotopic mapping data.  
