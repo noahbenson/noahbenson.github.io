@@ -285,11 +285,11 @@ permalink: /cv/
   Receptive Field Modeling: Methods, Challenges, and Insights. *Journal of
   Vision* **25**(9):1982. DOI:
   [10.1167/jov.25.9.1982](https://doi.org/10.1167/jov.25.9.1982)
-* Ribeiro FL, Bambridge-Lozan T, Benson NC, Schwarzkopf DS, Puckett AM,
+* Ribeiro FL, Bambridge-Lozan T, **Benson NC**, Schwarzkopf DS, Puckett AM,
   Bollmann S (**2024**) Building a Comprehensive Toolkit for Human Visual
   Cortex Parcellation. *Journal of Vision* **24**(10):691. DOI:
   [10.1167/jov.24.10.691](https://doi.org/10.1167/jov.24.10.691)
-* Kruper J, Richie-Halford A, Benson NC, Caffarra S, Owen J, Wu Y, Lee A, Lee
+* Kruper J, Richie-Halford A, **Benson NC**, Caffarra S, Owen J, Wu Y, Lee A, Lee
   CS, Yeatman JD, Rokem A (**2023**) Specific and non-linear effects of
   glaucoma on optic radiation tissue properties. *Optical Society of America, Fall
   Vision Meeting* **23**:73. DOI:
