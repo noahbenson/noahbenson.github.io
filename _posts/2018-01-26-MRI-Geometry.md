@@ -1,6 +1,7 @@
 ---
 layout: post
 title: MRI Data Representation and Geometry
+mathjax: true
 ---
 
 <a name="top"></a>An introduction to the representation of data and geometry in neuroscience MRI.

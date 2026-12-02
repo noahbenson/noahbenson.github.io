@@ -10,7 +10,3 @@ have a strong interest in neuroscientific knowledge representation and data
 sharing, and my work deals heavily with large datasets such as the [Human
 Connectome Project](https://db.humanconnectome.org/). I work primarily with the
 visual system.
-
-
-
-

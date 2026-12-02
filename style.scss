@@ -81,7 +81,7 @@ a {
   &:hover, &:active {
     color: $blue;
   }
-  font: $helveticaNeue;
+  font-family: $helveticaNeue;
 }
 
 ul, ol {
@@ -117,14 +117,45 @@ img {
   max-width: 100%;
 }
 
-// Fixes images in popup boxes from Google Translate
-.gmnoprint img {
-  max-width: none;
-}
-
 .date {
   font-style: italic;
   color: $gray;
+}
+
+div.toTop {
+  width: 100%;
+  vertical-align: middle;
+  text-align: right;
+  margin-top: -20px;
+  margin-bottom: 0;
+  font-size: 10pt;
+}
+
+.archive-notice {
+  margin: 20px 0;
+  padding: 12px 15px;
+  border-left: 4px solid $gray;
+  background: $lightGray;
+  color: $darkGray;
+  font-size: 16px;
+}
+
+.archive-link {
+  margin-top: 30px;
+  font-size: 14px;
+  color: $gray;
+}
+
+.cv-download {
+  margin: 0 0 25px;
+}
+
+.cv-download a {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 1px solid $blue;
+  border-radius: 4px;
+  font-size: 16px;
 }
 
 // Specify the color of the selection
@@ -266,10 +297,6 @@ nav {
     color: $gray;
     font-size: 22px;
     font-style: italic;
-  }
-
-  .comments {
-    margin-top: 10px;
   }
 
   .read-more {

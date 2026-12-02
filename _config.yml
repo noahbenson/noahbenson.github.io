@@ -1,89 +1,70 @@
 #
-# This file contains configuration flags to customize your site
+# Site identity
 #
 
-# The theme we use:
-theme: jekyll-theme-cayman
-show_downloads: false
-
-# Name of your site (displayed in the header)
+title: Noah C. Benson
 name: Noah C. Benson
-
-# Short bio or description (displayed in the header)
 description: Senior Data Scientist at UW
+lang: en-US
+avatar: https://avatars.githubusercontent.com/u/2005723?s=460&v=4
 
-# URL of your avatar or profile pic (you could use your GitHub profile pic)
-avatar: https://avatars0.githubusercontent.com/u/2005723?s=460&v=4
+# Theme (the custom layout and styles in this repo override it; kept for the
+# base styles imported by style.scss)
+theme: jekyll-theme-cayman
 
 #
-# Flags below are optional
+# Footer links
 #
 
-# Includes an icon in the footer for each username you enter
 footer-links:
-  dribbble:
   email: nben@uw.edu
-  facebook:
-  flickr:
   github: noahbenson
-  instagram:
-  linkedin:
-  pinterest:
-  rss: # just type anything here for a working RSS icon
-  twitter: 
   stackoverflow: "users/4957191/user16054"
-  youtube: # channel/<your_long_string> or user/<user-name>
-  googleplus: # anything in your profile username that comes after plus.google.com/
 
-# Enter your Disqus shortname (not your username) to enable commenting on posts
-# You can find your shortname on the Settings page of your Disqus account
-disqus:
+#
+# URLs and build
+#
 
-# Enter your Google Analytics web tracking code (e.g. UA-2110908-2) to activate tracking
-google_analytics:
-
-# Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)
-# Used for Sitemap.xml and your RSS feed
-url: http://noahbenson.github.io
-
-# If you're hosting your site at a Project repository on GitHub pages
-# (http://yourusername.github.io/repository-name)
-# and NOT your User repository (http://yourusername.github.io)
-# then add in the baseurl here, like this: "/repository-name"
+url: "https://nben.net"
 baseurl: ""
-
-#
-# !! You don't need to change any of the configuration flags below !!
-#
 
 permalink: /:title/
 
-# The release of Jekyll Now that you're using
-version: v1.2.0
-
-# Jekyll 3 now only supports Kramdown for Markdown
 kramdown:
-  # Use GitHub flavored markdown, including triple backtick fenced code blocks
   input: GFM
-  # Jekyll 3 and GitHub Pages now only support rouge for syntax highlighting
   syntax_highlighter: rouge
   syntax_highlighter_opts:
-    # Use existing pygments syntax highlighting css
-    css_class: 'highlight'
+    css_class: highlight
 
-# Set the Sass partials directory, as we're using @imports
 sass:
-  style: :expanded # You might prefer to minify using :compressed
+  style: expanded
+  sourcemap: never
+  quiet_deps: true
+  silence_deprecations:
+    - import
 
-# Use the following plug-ins
 plugins:
-  - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
-  - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
+  - jekyll-sitemap
+  - jekyll-feed
 
-# Exclude these files from your production _site
+# Restore the underscore-prefixed directories inside the prebuilt Sphinx docs.
+include:
+  - _static
+  - _sources
+
+# Defining exclude replaces Jekyll's defaults, so the generated/dev paths are
+# listed explicitly.
 exclude:
   - Gemfile
   - Gemfile.lock
+  - Dockerfile
+  - compose.yaml
+  - .dockerignore
+  - run.sh
   - LICENSE
   - README.md
   - CNAME
+  - node_modules
+  - vendor
+  - .sass-cache
+  - .jekyll-cache

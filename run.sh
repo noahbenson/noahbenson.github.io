@@ -1,15 +1,12 @@
-#! /bin/bash
-# Start the Jekyll server on your local computer
-# Assumes you have installed bundle.
+#!/usr/bin/env bash
+# Serve the site locally with Docker at http://localhost:4000.
+set -euo pipefail
 
-[ -d ./_posts ] && [ -r ./_config.yml ] || {
-    echo "run.sh needs to be run from in the blog directory!"
-    exit 1
-}
+cd "$(dirname "$0")"
 
-[ -a ./Gemfile ] || {
-    echo "source 'https://rubygems.org'" > Gemfile
-    echo "gem 'github-pages', group: :jekyll_plugins" >> Gemfile
-}
+if [ ! -d ./_posts ] || [ ! -r ./_config.yml ]; then
+  echo "run.sh must be run from the site root" >&2
+  exit 1
+fi
 
-bundle exec jekyll serve --incremental
+exec docker compose up --build --remove-orphans

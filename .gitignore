@@ -2,10 +2,10 @@ _site
 .DS_Store
 .jekyll
 .jekyll-metadata
+.jekyll-cache
 .bundle
 .vendor
+vendor
 .sass-cache
-Gemfile
-Gemfile.lock
 node_modules
 package.json
