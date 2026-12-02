@@ -4,6 +4,8 @@ title: Curriculum Vitae
 permalink: /cv/
 ---
 
+<p class="cv-download"><a href="{{ '/assets/CV.pdf' | relative_url }}" download>Download PDF version</a></p>
+
 ### Education
 
 * Post-doctoral Fellowships:
@@ -37,6 +39,24 @@ permalink: /cv/
   Graph Theory and NMR
 
 
+### Workshops Organized
+
+* **AI ABCs** — Author, Organizer, and Instructor; 2025&ndash;present, quarterly.
+  A 4-day introductory course on machine learning and AI.
+  [Coursebook](https://nben.net/AI-ABCs/)
+* **Summer Institute in Neuroimaging and Data Science ("NeuroHackademy")** —
+  PI, Organizer, and Instructor; 2016&ndash;present, annually. A 2-week summer
+  course and hackathon on neuroimaging and data science.
+  [Website](https://neurohackademy.org/)
+* **How to Stop Worrying and Love Computational Visual Neuroscience** —
+  Organizer and Instructor; 2024 Vision Sciences Society meeting satellite
+  event. A 3-hour workshop on reproducible visual neuroscience.
+  [Website](https://nben.net/vss2024/)
+* **Software Carpentry** — Organizer and Instructor; 2020&ndash;2026, quarterly.
+  A 4-day introductory course on data science tools for researchers.
+  [Website](https://software-carpentry.org/)
+
+
 ### Awards and Grants
 
 * **2025&ndash;2028**
@@ -54,7 +74,7 @@ permalink: /cv/
 * **2022&ndash;2027**
   Summer institute in Neuroimaging and Data Science  
   National Institute of Mental Health, R25 MH112480  
-  Lead-PI (Co-PI: Dr. Ariel Rokem)  
+  PI  
   Total award amount: $1,029,344
 * **2021&ndash;2024**
   CRCNS: Integrating gray and white matter data to understand the organization
@@ -64,6 +84,10 @@ permalink: /cv/
   Information and Communications Technology of Japan*  
   Co-PI (Lead-PI: Dr. Jonathan Winawer; Co-PI: Dr. Hiromasa Takemura)  
   Total award amount: $544,636
+* **2019&ndash;2020**
+  Neurohackademy Invited Instructor  
+  University of Washington eScience Institute  
+  [https://neurohackademy.org/](https://neurohackademy.org/)
 * **2013**
   Trainee Abstract Travel Award Winner,
   [Organization for Human Brain Mapping (OHBM)](https://www.humanbrainmapping.org/)
@@ -255,6 +279,35 @@ permalink: /cv/
   [10.17605/OSF.IO/9BXUT](https://doi.org/10.17605/OSF.IO/9BXUT)
 
 
+### Invited Talks
+
+* **Benson NC** (**2021**) Modeling the Visual Cortex: from Populations of
+  Neurons to Populations of Humans. Center for Information and Neural Networks,
+  Osaka, Japan. 15 October 2021.
+* **Benson NC** (**2021**) Modeling the Visual Cortex: from Populations of
+  Neurons to Populations of Humans. Micron (https://www.micron.com/).
+  14 July 2021.
+* **Benson NC** (**2021**) Variability of the Surface Area of the V1, V2, and V3
+  Maps in a Large Sample of Human Observers. Department of Psychology,
+  Stanford University. 26 February 2021.
+* **Benson NC** (**2020**) Introduction to the Geometry and Structure of the
+  Human Brain. Summer Institute in Neuroimaging and Data Science
+  ("NeuroHackademy"), University of Washington. 29 July 2020.
+* **Benson NC** (**2019**) Model-based fMRI and HCP data. Summer Institute in
+  Neuroimaging and Data Science ("NeuroHackademy"), University of Washington.
+  30 July 2019.
+* **Benson NC** (**2019**) The organization of V1-V3 and its heritability in 181
+  subjects from the Human Connectome Project. Department of Psychology,
+  University of Washington. 29 July 2019.
+* **Benson NC**, Broderick WF, M&uuml;ller H, Winawer J (**2017**) From Retina
+  to Extra-striate cortex: Forward Models of Visual Input; Toward a Standard
+  Cortical Observer. Optical Society of America, Fall Vision Meeting.
+* **Benson NC** (**2013**) Linking Structure and Function in Early Visual
+  Cortex. Department of Psychology, Stanford University. 18 November 2013.
+* **Benson NC** (**2012**) Anatomy and Retinotopy of Human Visual Cortex.
+  Department of Psychology, University of Washington. 4 September 2012.
+
+
 ### Conference Proceedings
 
 * Rutland JW, Delman BN, Huang KH, Verma G, **Benson NC**, Villavisanis DF,
@@ -321,7 +374,7 @@ permalink: /cv/
   Surface area and cortical magnification of V1, V2, and V3 in a large sample
   of human observers. _Vision Sciences Society_ (Poster)
 * Yoon J, **Benson NC**, Forenzo D, Engel SA, Winawer J, Kay KN (**2019**)
-  Heritability of V1/V2/V3 surface area in the 7t HCP Retinotopy
+  Heritability of V1/V2/V3 surface area in the 7T HCP Retinotopy
   Dataset. _Vision Sciences Society_ (Poster)
 * Burchell A, **Benson NC**, Zhou J, Winawer JA, Pelli DG (**2019**) Using fMRI
   to link crowding to hV4. _Vision Sciences Society_ (Talk)
@@ -343,10 +396,6 @@ permalink: /cv/
 * Broderick WF, **Benson NC**, Simoncelli EP, Winawer J (**2018**) Mapping
   spatial frequency preferences in the human visual cortex. *J. Vis.*
   **18**(10):253. (Poster)
-* **Benson NC**, Broderick WF, M&uuml;ller H, Winawer J (**2017**) From Retina
-  to Extra-striate cortex: Forward Models of Visual Input; Toward a Standard
-  Cortical Observer. _Optical Society of America, Fall Vision Meeting_ (Invited
-  Talk)
 * **Benson NC** (**2017**) Toward a standard cortical observer. *J. Vis.*
   **17**(15):11a. (Talk)
 * Zhou J, **Benson NC**, Pelli DG, Winawer J (**2017**) Conservation of crowding

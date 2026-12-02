@@ -146,6 +146,18 @@ div.toTop {
   color: $gray;
 }
 
+.cv-download {
+  margin: 0 0 25px;
+}
+
+.cv-download a {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 1px solid $blue;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
 // Specify the color of the selection
 ::-moz-selection {
   color: $black;
